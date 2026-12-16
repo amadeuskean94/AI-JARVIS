@@ -1,0 +1,1 @@
+fetch (https://app.base44.com/api/agents/6b21ff322a6afea6a26c2263,{"headers"{"authorization":"bearer" + b44u_c9bed5b8a76565874699f4b8725ca7ab316105f31ab3c4418355b13f8cd05138}};.then(response=>{returnresponse.blob}();
